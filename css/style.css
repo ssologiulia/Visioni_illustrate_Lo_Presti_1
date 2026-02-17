@@ -1,0 +1,413 @@
+:root{
+    --t-font: "yeseva one", serif;
+    --t-color:#FFA800;
+    --space: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "yinmar", sans-serif;
+    font-size: 20px;
+    color: #02006F;
+    max-width: 1920px;
+}
+
+header {
+    background-color: #E4CFB1;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: var(--space);
+}
+
+header nav ul li{
+    list-style: none;
+    font-family: var(--t-font);
+    
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: var(--t-font);
+    
+}
+
+header nav ul li a:hover{
+    color: #02006F;
+    text-decoration: underline;
+}
+
+header nav ul li a img{
+    width: 40px;
+    height: auto;
+}
+
+.hero-section{
+    max-width:100% ;
+    min-height: 700px;
+    background-image: url("/immagini/sfondo.svg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    gap: 360px;
+    align-items: center;
+}
+
+.hero-section h1{
+    font-size: 80px;
+    color: white;
+    font-family: var(--t-font);
+    text-align: center;
+}
+
+.hero-section h2{
+    font-size: 100px;
+    margin-left:80px;
+    font-family: var(--t-font);
+    align-self: flex-start;
+}
+
+.hero-section h3{
+    font-size: 25px;
+    margin-left:var(--space);
+    font-family: var(--t-font);
+    align-self: flex-end;
+}
+
+.inaugurazione{
+    max-width: 55%;
+    min-height: 300px;
+    margin: 125px 250px;
+}
+
+.inaugurazione h4{
+    font-size: 24px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-bottom: var(--space);
+}
+#artisti h4 {
+    font-size: 24px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-left: 230px;
+    margin-bottom: var(--space);
+}
+
+.tab {
+    max-width: 70%;
+    margin-left: 200px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.card{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    margin: var(--space);
+}
+
+.card h5 {
+    font-size: 22px;
+    font-family:var(--t-font);
+    color:var(--t-color);
+    margin-top: var(--space);
+    
+}
+
+.card h5 a{
+    text-decoration: none;
+    color: var(--t-color);
+}
+
+.card h5 a:hover{
+    color: #02006F;
+    text-decoration: underline;
+}
+.box {
+    width: 300px;
+    height: 300px;
+}
+
+.box img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    object-position: top;
+}
+
+footer {
+    background-color: #E4CFB1;
+}
+
+footer nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 50px var(--space);
+}
+
+footer nav ul li{
+    list-style: none;
+    font-family: var(--t-font);
+    
+}
+
+footer nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: var(--t-font);
+    
+}
+
+footer nav ul li a:hover{
+    color: #02006F;
+    text-decoration: underline;
+}
+
+#artisti-t h4 {
+    font-size: 24px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-left: 230px;
+    margin-top: 100px;
+    margin-bottom: var(--space);
+}
+
+.intro{
+    margin:50px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.intro img{
+    max-width: 300px;
+    min-height: auto;
+
+}
+
+.intro h4, p {
+    max-width: 70%;
+}
+
+.intro h4{
+    font-size: 24px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-bottom: var(--space);
+}
+
+.mostra{
+    max-width: 90%;
+    min-height: 300px;
+    margin: 125px;
+    margin-left: 200px;
+}
+
+.mostra h4{
+    font-size: 24px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-bottom: var(--space);
+}
+
+.mostra p{
+    max-width: 75%;
+    margin-bottom: var(--space);
+}
+
+.artist {
+    max-width: 70%;
+    margin: 125px;
+    margin-left: 300px;
+}
+
+.artist h3{
+    font-size: 30px;
+    font-family: var(--t-font);
+    color: var(--t-color);
+    margin-bottom: var(--space);
+}
+
+.artist p{
+    margin-bottom: var(--space);
+}
+
+.tab-img{ 
+    max-width: 80%;
+    margin: 50px;
+    margin-left: 100px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.tab-img img{
+    max-width: 300px;
+    min-height: auto;
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        max-width: 480px;
+        font-size: 14px;
+    }
+
+    .hero-section{
+        max-width:100% ;
+        min-height: 600px;
+        gap: 67px;
+    }
+
+    .hero-section h1{
+        font-size: 30px;
+    }
+
+    .hero-section h2{
+        font-size: 40px;
+        margin-left: var(--space);
+    }
+
+    .hero-section h3{
+        font-size: 16px;
+    }
+
+    .inaugurazione{
+        max-width: 100%;
+        min-height: 400px;
+        margin: 70px;
+    }
+    
+    .inaugurazione h4{
+        font-size: 20px;
+    }
+    
+
+    #artisti h4 {
+        font-size: 20px;
+        margin-left: 70px;
+    }
+
+    #artisti-t h4 {
+        font-size: 20px;
+        margin-left: 70px;
+        margin-top: 70px;
+    }
+
+    .tab {
+        max-width: 100%;
+        margin: 40px;
+    }
+    
+    
+    .card h5 {
+        font-size: 16px;
+        
+    }
+    
+  
+    .box {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .box img{
+        width: 100%;
+        height: 100%;
+        object-fit:cover;
+        object-position: top;
+    }
+
+    footer nav ul{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 50px var(--space);
+    }
+
+    footer nav ul li{
+        margin: 10px;
+    }
+
+    .intro{
+        margin: 50px var(--space);
+        display: flex;
+        gap: var(--space);
+        align-items: flex-start;
+    }
+    
+    .intro img{
+        max-width: 150px;
+        min-height: auto;
+    
+    }
+    
+    .intro h4, p {
+        max-width: 90%;
+    }
+    
+    .intro h4{
+        font-size: 20px;
+    }
+
+    .mostra{
+        max-width: 100%;
+        min-height: 300px;
+        margin: 50px;
+       
+    }
+    
+    .mostra h4{
+        font-size: 24px;
+        font-family: var(--t-font);
+        color: var(--t-color);
+        margin-bottom: var(--space);
+    }
+    
+    .mostra p{
+        max-width: 75%;
+        margin-bottom: var(--space);
+    }
+    
+    .artist {
+        max-width: 70%;
+        margin: 70px;
+        margin-left: 100px;
+    }
+    
+    .artist h3{
+        font-size: 24px;
+    }
+    
+    
+    .tab-img{ 
+        max-width: 80%;
+        margin: 50px;
+        margin-left: 70px;
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    
+    .tab-img img{
+        max-width: 150px;
+        min-height: auto;
+    }
+}
